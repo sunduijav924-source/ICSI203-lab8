@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hangman (Монгол) — Дарааллаар таах</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <h1>HANGMAN — Монгол</h1>
+      <p class="sub">Үсгийг <b>дарааллаар нь</b> таана. (Өмнөх үсэг зөв болоогүй үед дараагийн зөв үсэг дарсан ч алдаа)</p>
+    </header>
+
+    <main class="grid">
+      <section class="card left">
+        <div class="imgBox">
+          <img id="hangmanImg" src="1.png" alt="hangman" />
+        </div>
+
+        <button id="btnPlay" class="playBtn">▶ PLAY</button>
+
+        <div class="stats">
+          <div class="pill">Алдаа: <b id="wrongCount">0</b> / <b id="maxWrong">5</b></div>
+          <div class="pill">Төлөв: <b id="status">PLAY дарж эхлүүл</b></div>
+        </div>
+
+        <div class="controls">
+          <button id="btnNew">Шинэ асуулт</button>
+          <button id="btnReset">Дахин эхлүүлэх</button>
+        </div>
+      </section>
+
+      <section class="card right">
+        <div class="qBox">
+          <div class="label">Асуулт</div>
+          <div id="question" class="question">...</div>
+        </div>
+
+        <div class="wordBox">
+          <div class="label">Хариулт</div>
+          <div id="word" class="word">_ _ _</div>
+
+          <button id="btnHint" class="hintBtn">💡 Тусламж (1 удаа)</button>
+          <div class="hint" id="hintBox" style="display:none">
+            Дараагийн таах үсэг: <b id="nextLetter">-</b>
+          </div>
+        </div>
+
+        <div class="alphaBox">
+          <div class="label">Үсгүүд (35)</div>
+          <div id="alphabet" class="alphabet"></div>
+          <div class="tiny">Товчлуур дээр дарж эсвэл гар дээрээс үсэг дарж болно.</div>
+        </div>
+
+        <div class="msg" id="message"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>© Сундуйжав</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
